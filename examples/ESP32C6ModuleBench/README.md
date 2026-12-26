@@ -1,12 +1,6 @@
 # ESP32-C6 模块板外设验证固件
 
-当前平台（2026-12-06更换供电后）：使用外部可调高压电源，CHIP_EN=GPIO10；GPIO22上电拉低，不自动启动升压。此修改需要重新烧录，下方旧COM59测试记录不代表新平台已验证。
-
-2026-12-06：COM59已升级固件1.5，支持[正向/反向持续恒流](../../docs/CONTINUOUS_DC.md)。仍使用下面的Python入口；重新打开上位机后可见“恒流测试”页。
-
-2026-12-05已在COM59烧录Manual-1.4并通过输出关闭状态下的初始化、OTP及配置验证，见[本次记录](../../hardware/bringup/2026-12-05-vendor-calibration/README.md)和[校准操作](../../docs/VENDOR_CALIBRATION.md)。以下初始整理记录中的“未烧录”描述只代表当时状态。
-
-基于此前 C6BoostBench 实测版本整理，使用同一个 Python 上位机：
+此固件适用于固定引脚的模块板，使用外部可调高压电源。请核对本目录的 BoardConfig.h，再用与 ESP32C6Bringup 共用的 Python 上位机连接。参见[恒流配置](../../docs/CONTINUOUS_DC.md)和[校准说明](../../docs/VENDOR_CALIBRATION.md)。
 
 ```powershell
 python examples/ESP32C6Bringup/pc/c6_console.py
