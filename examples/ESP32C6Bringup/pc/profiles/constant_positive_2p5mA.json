@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "kind": "nnc6521-waveform",
+  "config": {
+    "asymmetric": 0,
+    "positiveEnabled": 1,
+    "negativeEnabled": 0,
+    "sourceBEnabled": 1,
+    "positiveTicks": 20000,
+    "negativeTicks": 20000,
+    "restTicks": 0,
+    "silentTicks": 0,
+    "phaseDelayTicks": 0,
+    "positiveShift": 0,
+    "negativeShift": 0,
+    "positiveOffset": 0,
+    "negativeOffset": 0,
+    "gain": 1,
+    "maxCurrentMicroamps": 5000,
+    "alternating": 0,
+    "alternatingPeriodTicks": 0,
+    "alternatingSilentTicks": 0,
+    "dischargeTicks": 0,
+    "dischargePositive": 0,
+    "dischargeNegative": 0
+  },
+  "samples": [
+    98
+  ]
+}

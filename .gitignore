@@ -1,0 +1,13 @@
+.pio/
+tmp/
+dist/
+tests/build/
+__pycache__/
+*.pyc
+*.log
+/examples/*/pc/logs/
+/en/
+
+# Local bench records, board designs and vendor distributions
+/hardware/
+/datasheet/

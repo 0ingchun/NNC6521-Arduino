@@ -1,0 +1,9 @@
+{
+  "name": "NNC6521",
+  "version": "0.5.0",
+  "description": "Arduino SPI driver for the Nanochap NNC6521 dual-channel waveform generator",
+  "keywords": ["nnc6521", "spi", "waveform"],
+  "frameworks": "arduino",
+  "platforms": "*",
+  "build": {"srcDir": "src", "includeDir": "src"}
+}

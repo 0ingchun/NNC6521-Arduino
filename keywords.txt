@@ -1,0 +1,6 @@
+NNC6521	KEYWORD1
+begin	KEYWORD2
+configureWaveform	KEYWORD2
+startSynchronized	KEYWORD2
+stopAll	KEYWORD2
+readStatus	KEYWORD2

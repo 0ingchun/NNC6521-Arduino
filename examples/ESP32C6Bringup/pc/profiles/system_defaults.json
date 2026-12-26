@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "begin": {
+    "spiHz": 1000000,
+    "sourceHz": 2000000,
+    "readDelay": 0,
+    "startup": 20,
+    "reset": 5
+  },
+  "clock": {
+    "divider": 0,
+    "output": 0,
+    "us": 100
+  },
+  "lead": {
+    "mask": 0,
+    "threshold": 240,
+    "delay": 240,
+    "count": 2,
+    "vdac1": 2,
+    "vdac2": 2,
+    "mode": 1,
+    "low": 16,
+    "delayEn": 1,
+    "irq": 1
+  },
+  "lvd": {
+    "enabled": 0,
+    "threshold": 4,
+    "irq": 0
+  },
+  "irq": {
+    "channel": 1,
+    "enabled": 0,
+    "first": 1,
+    "second": 127,
+    "count": 2
+  },
+  "duration_ms": 500,
+  "kind": "nnc6521-system-settings"
+}
