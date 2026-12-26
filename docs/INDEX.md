@@ -2,6 +2,10 @@
 
 [项目首页](../README.md) · [开发参考 PDF](NNC6521_REFERENCE.pdf) · [最新实验结果](EXPERIMENT_RESULTS.md)
 
+## 芯片手册
+
+NNC6521 中文数据手册 A/6 重排版，共 34 页，仅供参考。可[查看 PDF](https://github.com/0ingchun/NNC6521-Arduino/blob/main/reference/NNC6521-A6/NNC6521_A6.pdf)、[在线阅读 Markdown](https://github.com/0ingchun/NNC6521-Arduino/blob/main/reference/NNC6521-A6/NNC6521_A6.md) 或[下载离线 HTML](https://github.com/0ingchun/NNC6521-Arduino/raw/refs/heads/main/reference/NNC6521-A6/NNC6521_A6.html)。离线版内嵌插图，下载后用浏览器打开。
+
 ## 接线与编程
 
 - [NNC6521 开发参考](NNC6521_REFERENCE.md)　引脚、电源、时钟、样点和常用寄存器。依据 A/6 资料整理，仅供参考。
@@ -26,4 +30,4 @@
 - [0.5.0 变更](RELEASE_0.5.0.md) · [历次台架结论](PROJECT_STATUS.md) · [编译与测试](VALIDATION.md)
 - [资料差异](DATASHEET_NOTES.md) · [应用笔记核对](APPLICATION_NOTES_REVIEW.md) · [原厂产品页](https://www.nanochap.com/chip_del/id-3.html)
 
-历史记录中的版本、接线和实测数值仅适用于对应实验。原厂资料包和原始采集文件未随仓库分发。
+历史记录中的版本、接线和实测数值仅适用于对应实验。仓库只收录手册重排版，未收录原厂资料包和原始采集文件。

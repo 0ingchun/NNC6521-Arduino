@@ -2,7 +2,7 @@
 
 通过 SPI 控制 NNC6521 的两路恒流输出。支持自定义波形、AM 包络、双通道同步、OTP 电流校准和中断读取，附带 Python 图形上位机。
 
-**[下载 Arduino 库 0.5.0](https://github.com/0ingchun/NNC6521-Arduino/releases/download/v0.5.0/NNC6521-0.5.0.zip)** · [开发参考 PDF](docs/NNC6521_REFERENCE.pdf) · [最新实验结果](docs/EXPERIMENT_RESULTS.md) · [ESP32-C6 上位机](examples/ESP32C6Bringup/README.md) · [文档目录](docs/INDEX.md)
+**[下载 Arduino 库 0.5.0](https://github.com/0ingchun/NNC6521-Arduino/releases/download/v0.5.0/NNC6521-0.5.0.zip)** · [A/6 手册 PDF](https://github.com/0ingchun/NNC6521-Arduino/blob/main/reference/NNC6521-A6/NNC6521_A6.pdf) · [最新实验结果](docs/EXPERIMENT_RESULTS.md) · [ESP32-C6 上位机](examples/ESP32C6Bringup/README.md) · [文档目录](docs/INDEX.md)
 
 > [!WARNING]
 > **电刺激免责声明**　本项目仅供电子工程开发和电阻假负载测试。严禁将输出连接人体或动物，禁止用于诊断、治疗或康复。示例和台架数据不提供医疗用途的安全保证。改线前请切断高压，使用独立限流和断电措施，勿依赖软件报警作为唯一保护。
@@ -51,4 +51,11 @@ python examples/ESP32C6Bringup/pc/c6_console.py
 
 实物测试主要使用 ESP32-C6。STM32、nRF、CH32、RP2040/RP2350 和 ESP8266 等平台以代表板编译验证为主，CH5xx 使用 WCH SDK 桥接。
 
-**芯片资料**　[NNC6521 开发参考（PDF）](docs/NNC6521_REFERENCE.pdf) · [在线阅读（Markdown）](docs/NNC6521_REFERENCE.md)。本项目依据厂商 A/6 资料、库源码和实测结果独立编写，非原厂手册，仅供参考。完整规格与勘误请向 [Nanochap](https://www.nanochap.com/chip_del/id-3.html) 查询。
+## 芯片资料
+
+| 文档 | 内容 | 阅读方式 |
+|---|---|---|
+| NNC6521 数据手册 A/6 重排版 | 34 页，含引脚、电气规格、寄存器、应用电路与封装图 | [PDF](https://github.com/0ingchun/NNC6521-Arduino/blob/main/reference/NNC6521-A6/NNC6521_A6.pdf) · [Markdown](https://github.com/0ingchun/NNC6521-Arduino/blob/main/reference/NNC6521-A6/NNC6521_A6.md) · [下载离线 HTML](https://github.com/0ingchun/NNC6521-Arduino/raw/refs/heads/main/reference/NNC6521-A6/NNC6521_A6.html) |
+| Arduino 开发参考 | 4 页，含 ESP32-C6 接线、时序换算和台架结果 | [PDF](docs/NNC6521_REFERENCE.pdf) · [Markdown](docs/NNC6521_REFERENCE.md) |
+
+两份文档均仅供参考。手册重排版按暖芯迦 A/6 原页次整理，省略修订人姓名和第 34 页末行，保留原厂技术说明与免责声明。完整规格和最新勘误请向 [Nanochap](https://www.nanochap.com/chip_del/id-3.html) 查询。
